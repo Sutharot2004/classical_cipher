@@ -1,0 +1,10 @@
+delete
+
+rmdir /s /q build
+rmdir /s /q dist
+del /q ClassicalCrypto.spec
+
+
+build
+
+pyinstaller --onefile --windowed --icon=icon.ico --add-data "icon.ico;." --name ClassicalCrypto gui_app.py
